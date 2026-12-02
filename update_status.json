@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T16:45:34+09:00",
+  "checked_at": "2026-12-02T23:27:56+09:00",
   "timezone": "Asia/Seoul",
   "sources": {
     "fss_deposit_020000": {
@@ -7,30 +7,36 @@
       "count": 40,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-01T16:45:34+09:00",
+      "last_success_at": "2026-12-02T23:27:56+09:00",
       "message": "수집 완료"
     },
     "fss_deposit_030300": {
       "status": "partial",
-      "count": 397,
-      "missing_count": 1,
+      "count": 396,
+      "missing_count": 2,
       "missing_products": [
         {
           "id": "FSS_deposit_0010345_HK00007",
           "bank": "애큐온저축은행",
           "name": "애큐온모바일예금",
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        },
+        {
+          "id": "FSS_deposit_0012711_24531",
+          "bank": "엔에이치저축은행",
+          "name": "NH특판정기예금(모바일)",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2026-12-01T16:45:34+09:00",
-      "message": "1개 상품 비교 제외 · 이전 기록 보존"
+      "last_success_at": "2026-12-02T23:27:56+09:00",
+      "message": "2개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_savings_020000": {
       "status": "ok",
       "count": 60,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-01T16:45:34+09:00",
+      "last_success_at": "2026-12-02T23:27:56+09:00",
       "message": "수집 완료"
     },
     "fss_savings_030300": {
@@ -38,7 +44,7 @@
       "count": 278,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-01T16:45:34+09:00",
+      "last_success_at": "2026-12-02T23:27:56+09:00",
       "message": "수집 완료"
     },
     "fsb_parking": {
@@ -48,19 +54,17 @@
       "message": "JSONDecodeError — 응답·네트워크 확인 필요"
     },
     "kb_cma": {
-      "status": "ok",
-      "count": 2,
-      "missing_count": 0,
-      "missing_products": [],
+      "status": "failed",
+      "count": 0,
       "last_success_at": "2026-12-01T16:45:34+09:00",
-      "message": "수집 완료"
+      "message": "ConnectTimeout — 응답·네트워크 확인 필요"
     },
     "kakao_parking": {
       "status": "ok",
       "count": 1,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-01T16:45:34+09:00",
+      "last_success_at": "2026-12-02T23:27:56+09:00",
       "message": "수집 완료"
     },
     "kfb_parking": {
