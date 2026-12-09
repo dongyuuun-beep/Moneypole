@@ -1,14 +1,21 @@
 {
-  "checked_at": "2026-12-08T14:41:50+09:00",
+  "checked_at": "2026-12-09T11:41:23+09:00",
   "timezone": "Asia/Seoul",
   "sources": {
     "fss_deposit_020000": {
-      "status": "ok",
-      "count": 40,
-      "missing_count": 0,
-      "missing_products": [],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
-      "message": "수집 완료"
+      "status": "partial",
+      "count": 39,
+      "missing_count": 1,
+      "missing_products": [
+        {
+          "id": "FSS_deposit_0014674_01013000110000000001",
+          "bank": "주식회사 케이뱅크",
+          "name": "코드K 정기예금",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        }
+      ],
+      "last_success_at": "2026-12-09T11:41:23+09:00",
+      "message": "1개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_deposit_030300": {
       "status": "partial",
@@ -28,7 +35,7 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
+      "last_success_at": "2026-12-09T11:41:23+09:00",
       "message": "2개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_savings_020000": {
@@ -36,7 +43,7 @@
       "count": 60,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
+      "last_success_at": "2026-12-09T11:41:23+09:00",
       "message": "수집 완료"
     },
     "fss_savings_030300": {
@@ -44,7 +51,7 @@
       "count": 278,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
+      "last_success_at": "2026-12-09T11:41:23+09:00",
       "message": "수집 완료"
     },
     "fsb_parking": {
@@ -58,7 +65,7 @@
       "count": 2,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
+      "last_success_at": "2026-12-09T11:41:23+09:00",
       "message": "수집 완료"
     },
     "kakao_parking": {
@@ -66,7 +73,7 @@
       "count": 1,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-08T14:41:50+09:00",
+      "last_success_at": "2026-12-09T11:41:23+09:00",
       "message": "수집 완료"
     },
     "kfb_parking": {
