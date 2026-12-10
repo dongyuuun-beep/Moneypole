@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T11:41:23+09:00",
+  "checked_at": "2026-12-10T15:55:01+09:00",
   "timezone": "Asia/Seoul",
   "sources": {
     "fss_deposit_020000": {
@@ -14,18 +14,30 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2026-12-09T11:41:23+09:00",
+      "last_success_at": "2026-12-10T15:55:01+09:00",
       "message": "1개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_deposit_030300": {
       "status": "partial",
       "count": 396,
-      "missing_count": 2,
+      "missing_count": 4,
       "missing_products": [
         {
           "id": "FSS_deposit_0010345_HK00007",
           "bank": "애큐온저축은행",
           "name": "애큐온모바일예금",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        },
+        {
+          "id": "FSS_deposit_0010485_401001",
+          "bank": "대명상호저축은행",
+          "name": "정기예금",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        },
+        {
+          "id": "FSS_deposit_0010485_401004",
+          "bank": "대명상호저축은행",
+          "name": "E-플러스 정기예금",
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         },
         {
@@ -35,24 +47,37 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2026-12-09T11:41:23+09:00",
-      "message": "2개 상품 비교 제외 · 이전 기록 보존"
+      "last_success_at": "2026-12-10T15:55:01+09:00",
+      "message": "4개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_savings_020000": {
       "status": "ok",
       "count": 60,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-09T11:41:23+09:00",
+      "last_success_at": "2026-12-10T15:55:01+09:00",
       "message": "수집 완료"
     },
     "fss_savings_030300": {
-      "status": "ok",
-      "count": 278,
-      "missing_count": 0,
-      "missing_products": [],
-      "last_success_at": "2026-12-09T11:41:23+09:00",
-      "message": "수집 완료"
+      "status": "partial",
+      "count": 277,
+      "missing_count": 2,
+      "missing_products": [
+        {
+          "id": "FSS_savings_0010485_310002",
+          "bank": "대명상호저축은행",
+          "name": "더 드림 정기적금",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        },
+        {
+          "id": "FSS_savings_0010485_401003",
+          "bank": "대명상호저축은행",
+          "name": "정기적금",
+          "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
+        }
+      ],
+      "last_success_at": "2026-12-10T15:55:01+09:00",
+      "message": "2개 상품 비교 제외 · 이전 기록 보존"
     },
     "fsb_parking": {
       "status": "failed",
@@ -65,16 +90,14 @@
       "count": 2,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2026-12-09T11:41:23+09:00",
+      "last_success_at": "2026-12-10T15:55:01+09:00",
       "message": "수집 완료"
     },
     "kakao_parking": {
-      "status": "ok",
-      "count": 1,
-      "missing_count": 0,
-      "missing_products": [],
+      "status": "failed",
+      "count": 0,
       "last_success_at": "2026-12-09T11:41:23+09:00",
-      "message": "수집 완료"
+      "message": "카카오뱅크 기본금리 형식 변경"
     },
     "kfb_parking": {
       "status": "unavailable",
