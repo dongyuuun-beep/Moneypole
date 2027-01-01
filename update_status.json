@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T07:41:05+09:00",
+  "checked_at": "2027-01-02T07:46:41+09:00",
   "timezone": "Asia/Seoul",
   "sources": {
     "fss_deposit_020000": {
@@ -14,7 +14,7 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2027-01-01T07:41:05+09:00",
+      "last_success_at": "2027-01-02T07:46:41+09:00",
       "message": "1개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_deposit_030300": {
@@ -59,7 +59,7 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2027-01-01T07:41:05+09:00",
+      "last_success_at": "2027-01-02T07:46:41+09:00",
       "message": "6개 상품 비교 제외 · 이전 기록 보존"
     },
     "fss_savings_020000": {
@@ -67,7 +67,7 @@
       "count": 60,
       "missing_count": 0,
       "missing_products": [],
-      "last_success_at": "2027-01-01T07:41:05+09:00",
+      "last_success_at": "2027-01-02T07:46:41+09:00",
       "message": "수집 완료"
     },
     "fss_savings_030300": {
@@ -88,14 +88,14 @@
           "reason": "이번 공식 수집 목록에 없음 · 판매 종료 여부 미확인"
         }
       ],
-      "last_success_at": "2027-01-01T07:41:05+09:00",
+      "last_success_at": "2027-01-02T07:46:41+09:00",
       "message": "2개 상품 비교 제외 · 이전 기록 보존"
     },
     "fsb_parking": {
       "status": "failed",
       "count": 0,
       "last_success_at": "2026-11-23T07:29:16+09:00",
-      "message": "JSONDecodeError — 응답·네트워크 확인 필요"
+      "message": "RetryError — 응답·네트워크 확인 필요"
     },
     "kb_cma": {
       "status": "failed",
